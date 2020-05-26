@@ -1,5 +1,5 @@
 
-This page lists the repositories built with the purpose of modeling the RudderStack data residing in the data warehouses, using popular tools such as **DBT Cloud** and **Looker**
+This page lists the repositories built with the purpose of modeling the RudderStack data residing in the data warehouses, using popular tools such as **DBT Cloud** and **Looker**.
 
 ## DBT Code for Sessionization on RudderStack
 
