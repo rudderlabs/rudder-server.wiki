@@ -19,5 +19,5 @@ Check out our blog on [Identity Graphs and Identity Resolution and its implement
 
 Link to the repository: [Here](https://github.com/rudderlabs/looker-snowflake-webapp)
 
-This repository contains code for the integration of Looker with the RudderStack web app using Snowflake data.
+This repository contains code for the integration of Looker with the RudderStack web app using a Snowflake Data Warehouse.
 
