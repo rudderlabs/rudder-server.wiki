@@ -10,7 +10,7 @@ This wiki contains some additional useful information about RudderStack and its 
 
 - [RudderStack Architecture](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Architecture)
 - [RudderStack Setup Instructions](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack)
-- [RudderStack Client SDKs](https://github.com/ameypv-rudder/rudder-server/wiki/RudderStack-Client-SDKs)
+- [RudderStack Client SDKs](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Client-SDKs)
 - [RudderStack Config Generator](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Config-Generator)
 - [Data Modeling using RudderStack](https://github.com/rudderlabs/rudder-server/wiki/Data-Modeling-using-RudderStack)
 - [RudderStack Telemetry](https://github.com/rudderlabs/rudder-server/wiki/Telemetry)
