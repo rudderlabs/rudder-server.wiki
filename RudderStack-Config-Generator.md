@@ -46,7 +46,7 @@ If you have done [Native RudderStack Installation](https://docs.rudderstack.com/
 - Also add `RSERVER_BACKEND_CONFIG_CONFIG_JSONPATH=<absolute_path_to_workspace_config>`. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
 
 If you have setup [RudderStack on developer machine](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack/developer-machine-setup)
-- Open `config/config.toml`. Set `configFromFile` to true and `configJSONPath` to the absolute path of the downloaded workspace configuration file location.
+- Open `config/config.toml`. Look for `configFromFile` and `configJSONPath` under `[BackendConfig]`. Set `configFromFile` to true and `configJSONPath` to the absolute path of the downloaded workspace configuration file location.
 
 ## Contact Us
 
