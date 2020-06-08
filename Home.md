@@ -16,7 +16,7 @@ This wiki contains some additional useful information about RudderStack and its 
   - [Identity Resolution using DBT and RudderStack](https://github.com/rudderlabs/dbt-id-resolution)
   - [Events Registry using DBT and RudderStack](https://github.com/rudderlabs/dbt-events-registry)
   - [Customer Journey Analysis using DBT and RudderStack](https://github.com/rudderlabs/dbt-customer-journey-analysis)
-  - [Sessionization using DBT and RudderStack](https://github.com/rudderlabs/dbt-sessionizaton)
+  - [Sessionization using DBT and RudderStack](https://github.com/rudderlabs/dbt-sessionization)
 - [Looker Integration for RudderStack](https://github.com/rudderlabs/looker-snowflake-webapp)
 - [RudderStack Telemetry](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Telemetry)
 - [Other Useful RudderStack Documentation](https://docs.rudderstack.com/)
