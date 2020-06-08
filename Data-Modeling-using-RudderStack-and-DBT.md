@@ -3,7 +3,7 @@ This page lists the repositories built with the purpose of modeling the RudderSt
 
 ## DBT Code for Sessionization on RudderStack
 
-Link to the repository: [Here](https://github.com/rudderlabs/dbt-sessionizaton)
+Link to the repository: [Here](https://github.com/rudderlabs/dbt-sessionization)
 
 This repository contains the DBT code for creating session abstractions on the RudderStack data residing in Google BigQuery.
 
