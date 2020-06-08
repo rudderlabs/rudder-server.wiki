@@ -15,9 +15,15 @@ This repository contains a sample DBT project for ID Resolution in a RudderStack
 
 Check out our blog on [Identity Graphs and Identity Resolution and its implementation in SQL](https://rudderstack.com/blog/identity-graph-and-identity-resolution-in-sql/)
 
-## Looker Integration for RudderStack
+## DBT Code for Events Registry on RudderStack
 
-Link to the repository: [Here](https://github.com/rudderlabs/looker-snowflake-webapp)
+Link to the repository: [Here](https://github.com/rudderlabs/dbt-events-registry)
 
-This repository contains code for the integration of Looker with the RudderStack web app using a Snowflake Data Warehouse.
+This repository contains a sample DBT project for creating events registry on the RudderStac data residing in Google BigQuery.
+
+## DBT Code for Customer Journey Analysis on RudderStack
+
+Link to the repository: [Here](https://github.com/rudderlabs/dbt-customer-journey-analysis)
+
+This repository contains sample DBT code for performing efficient customer journey analysis on the RudderStack data residing in Google BigQuery.
 
