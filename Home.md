@@ -12,6 +12,7 @@ This wiki contains some additional useful information about RudderStack and its 
 - [RudderStack Setup Instructions](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack)
 - [RudderStack Client SDKs](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Client-SDKs)
 - [RudderStack Config Generator](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Config-Generator)
-- [Data Modeling using RudderStack](https://github.com/rudderlabs/rudder-server/wiki/Data-Modeling-using-RudderStack)
+- [Data Modeling using RudderStack and DBT](https://github.com/rudderlabs/rudder-server/wiki/Data-Modeling-using-RudderStack)
+- [Looker Integration for RudderStack](https://github.com/rudderlabs/looker-snowflake-webapp)
 - [RudderStack Telemetry](https://github.com/rudderlabs/rudder-server/wiki/RudderStack-Telemetry)
 - [Other Useful RudderStack Documentation](https://docs.rudderstack.com/)
