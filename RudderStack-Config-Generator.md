@@ -35,12 +35,12 @@ After adding the required sources and destinations, you can export your workspac
 To export the workspace configuration, click on the `EXPORT` button present at the right top of the Connections page. Keep a note of the downloaded workspace configuration file location.
 
 ## Start RudderStack With The Exported Workspace Config File
-For RudderStack to pick up the exported workspace config file, you need to do the following.
+For RudderStack to pick up the exported workspace config file, please follow the steps below:
 
 If you are running [RudderStack on Docker](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/docker):
 - Open `rudder-docker.yml`.
-- Uncomment `volumes` section under `backend` service. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
-- In `environment` section under `backend` service, uncomment the environment variable `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true`.
+- Uncomment the `volumes` section under the `backend` service. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
+- In the `environment` section under `backend` service, uncomment the environment variable `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true`.
 
 For a [Native RudderStack Installation](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/native-installation):
 - Open `.env` file. 
