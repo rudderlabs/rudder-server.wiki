@@ -1,9 +1,11 @@
-Rudderstack has two components - the **Control Plane** and the **Data Plane**. The Data Plane reliably delivers your event data. The Control Plane manages the configuration of your sources and destinations. This configuration can also be read from a file instead of the Control Plane if you don't wish to use our hosted Control Plane.
+RudderStack has two components - the **Control Plane** and the **Data Plane**. The Data Plane reliably delivers your event data, while the Control Plane manages the configuration of your sources and destinations.
 
-The **RudderStack Config Generator** provides the UI to manage the source and destination configurations without needing to signup, etc. All the source and destination configurations stay on your local storage. You can simply export or import the configurations to a JSON file.
+The easiest way to manage these configurations is through RudderStack's [Hosted Control Plane](https://app.rudderstack.com/). It is free, requires no setup, and allows you to send events with a limit of 1000 events/hour.
+
+You can also use the **RudderStack Config Generator** if you wish to manage the source and destination configurations locally, by exporting to or importing them from a JSON file.
 
 ## Setup
-Follow the instructions below to start RudderStack Config Generator.
+Follow the instructions below to start the RudderStack Config Generator.
 - Clone this repository.
 
   ```$ git clone https://github.com/rudderlabs/rudder-server.git```
@@ -16,11 +18,11 @@ Follow the instructions below to start RudderStack Config Generator.
 
   ```$ npm install```
 
-- Start RudderStack Config Generator
+- Start the RudderStack Config Generator
 
   ```$ npm start```
 
-The RudderStack Config Generator starts on the port 3000 i.e., [http://localhost:3000]().
+Note: The RudderStack Config Generator starts on the port 3000 i.e. [http://localhost:3000]().
 
 On a successful setup, you should see the following:
 
@@ -28,24 +30,24 @@ On a successful setup, you should see the following:
 
 ## Exporting Workspace Configuration
 
-After adding the required sources and destinations, you can export your workspace configuration. This workspace config is required by the RudderStack Server. To learn more about adding sources and destinations in RudderStack, refer to our documentation on [Adding a Source and Destination in RudderStack](https://docs.rudderstack.com/getting-started/adding-source-and-destination-rudderstack).
+After adding the required sources and destinations, you can export your workspace configuration. This workspace config is required by the RudderStack Server. To learn more about adding sources and destinations in RudderStack, refer to our documentation on [Adding a Source and Destination in RudderStack](https://docs.rudderstack.com/how-to-guides/adding-source-and-destination-rudderstack).
 
 To export the workspace configuration, click on the `EXPORT` button present at the right top of the Connections page. Keep a note of the downloaded workspace configuration file location.
 
 ## Start RudderStack With The Exported Workspace Config File
 For RudderStack to pick up the exported workspace config file, you need to do the following.
 
-If you are running [RudderStack in docker](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack/docker)
+If you are running [RudderStack in docker](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/docker)
 - Open `rudder-docker.yml`.
 - Uncomment `volumes` section under `backend` service. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
 - In `environment` section under `backend` service, uncomment the environment variable `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true`.
 
-If you have done [Native RudderStack Installation](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack/native-installation)
+If you have done [Native RudderStack Installation](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/native-installation)
 - Open `.env` file. 
 - Add `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true` to the file
 - Also add `RSERVER_BACKEND_CONFIG_CONFIG_JSONPATH=<absolute_path_to_workspace_config>`. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
 
-If you have setup [RudderStack on developer machine](https://docs.rudderstack.com/administrators-guide/installing-and-setting-up-rudderstack/developer-machine-setup)
+If you have setup [RudderStack on developer machine](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/developer-machine-setup)
 - Open `config/config.toml`. Look for `configFromFile` and `configJSONPath` under `[BackendConfig]`. Set `configFromFile` to true and `configJSONPath` to the absolute path of the downloaded workspace configuration file location.
 
 ## Contact Us
