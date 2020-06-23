@@ -37,17 +37,17 @@ To export the workspace configuration, click on the `EXPORT` button present at t
 ## Start RudderStack With The Exported Workspace Config File
 For RudderStack to pick up the exported workspace config file, you need to do the following.
 
-If you are running [RudderStack on Docker](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/docker)
+If you are running [RudderStack on Docker](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/docker):
 - Open `rudder-docker.yml`.
 - Uncomment `volumes` section under `backend` service. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
 - In `environment` section under `backend` service, uncomment the environment variable `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true`.
 
-If you have done [Native RudderStack Installation](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/native-installation)
+For a [Native RudderStack Installation](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/native-installation):
 - Open `.env` file. 
 - Add `RSERVER_BACKEND_CONFIG_CONFIG_FROM_FILE=true` to the file
 - Also add `RSERVER_BACKEND_CONFIG_CONFIG_JSONPATH=<absolute_path_to_workspace_config>`. Replace `<absolute_path_to_workspace_config>` with the absolute path of the downloaded workspace configuration file location.
 
-If you have setup [RudderStack on developer machine](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/developer-machine-setup)
+If you have setup [RudderStack on a developer machine](https://docs.rudderstack.com/get-started/installing-and-setting-up-rudderstack/developer-machine-setup):
 - Open `config/config.toml`. Look for `configFromFile` and `configJSONPath` under `[BackendConfig]`. Set `configFromFile` to true and `configJSONPath` to the absolute path of the downloaded workspace configuration file location.
 
 ## Contact Us
