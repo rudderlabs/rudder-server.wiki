@@ -1,6 +1,6 @@
 RudderStack has two components - the **Control Plane** and the **Data Plane**. The Data Plane reliably delivers your event data, while the Control Plane manages the configuration of your sources and destinations.
 
-The easiest way to manage these configurations is through RudderStack's [Hosted Control Plane](https://app.rudderstack.com/). It is free, requires no setup, and allows you to send events with a limit of 1000 events/hour.
+The easiest way to manage these configurations is through RudderStack's [Hosted Control Plane](https://app.rudderstack.com/). It is free, requires no setup, and allows you to send events without any limitation.
 
 You can also use the **RudderStack Config Generator** if you wish to manage the source and destination configurations locally, by exporting to or importing them from a JSON file.
 
