@@ -1,8 +1,6 @@
 # Introduction 
 
-RudderStack is an open-source, enterprise-ready Segment alternative written in Go. It is a platform for collecting, storing and routing customer event data to dozens of tools. 
-
-RudderStack runs as a single Go binary with PostgreSQL as the only external dependency. It also needs the destination-specific (e.g. Google Analytics, Amplitude,etc.) transformation code, which is essentially Node.js scripts.
+[RudderStack](https://rudderstack.com/) is a **customer data pipeline tool** for collecting, routing and processing data from your websites, apps, cloud tools, and data warehouse. It runs as a single Go binary with PostgreSQL as the only external dependency.
 
 This wiki contains some additional useful information about RudderStack and its functionalities.
 
