@@ -6,13 +6,11 @@ You can also use the **RudderStack Config Generator** if you wish to manage the 
 
 ## Setup
 Follow the instructions below to start the RudderStack Config Generator.
-- Clone this repository.
+- Clone [RudderStack Control Plane Lite](https://github.com/rudderlabs/config-generator) repository.
 
-  ```$ git clone https://github.com/rudderlabs/rudder-server.git```
+  ```$ git clone https://github.com/rudderlabs/config-generator.git```
 
-- Navigate to `utils/config-gen` directory.
-
-  ```$ cd rudder-server/utils/config-gen```
+- Navigate to Config Generator directory.
  
 - Install dependencies using npm. Please make sure that [Node.js 10.6](https://nodejs.org/en/download/) and npm are installed.
 
